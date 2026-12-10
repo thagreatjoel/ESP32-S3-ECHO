@@ -40,7 +40,7 @@ This project is my plan to get more into PCB design, component selection, power 
 
 The schematic is being developed in EasyEDA. I've been working on the microcontroller connections, USB interface, external flash, battery management, and voltage regulation.
 
-![Schematic](hardware/Schematic.png)
+![Schematic](hardware/Schematics.png)
 
 ### 2. PCB Layout
 
